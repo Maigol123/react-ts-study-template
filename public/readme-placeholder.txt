@@ -1,1 +1,0 @@
-Pasta public para imagens/arquivos estáticos acessados por /nome.ext.
